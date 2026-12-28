@@ -39,6 +39,8 @@ npm install
 npm run build
 ```
 
+Run `npm run typecheck` for an incremental TypeScript check without building the app. The cache stays in this checkout’s `tsconfig.tsbuildinfo`.
+
 For local development:
 
 ```bash
